@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* ===== CARROSSEL ===== */
+
+.carousel {
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+.slide {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 26px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== GERAL ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f0f0;
+}
+
+.div-mover {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    height: 100vh;
+}
+
+/* ===== COMPONENTES ===== */
+
+.btn-sec {
+    background-color: rgb(0, 234, 255);
+    border-radius: 58px;
+    width: 300px;
+    height: 600px;
+}
+
+/* ===== BARRA DE NAVEGAÇÃO ===== */
+
+.barra-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 90%;
+    height: 40px;
+    background-color: white;
+    border-radius: 58px;
+    align-items: center;
+    padding: 0 10px;
+}
+
+/* ===== BOTÃO ===== */
+
+.btn-container {
+    margin: 5px;
+    background-color: rgb(0, 119, 255);
+    width: 150px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 58px;
+    gap: 10px;
+    transition: all 0.4s ease;
+}
+
+.btn-container:hover {
+    width: 300px;
+    cursor: pointer;
+}
